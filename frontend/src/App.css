@@ -1,0 +1,274 @@
+/* Minimal black and white homepage styles */
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    margin-top: 0 !important;
+}
+
+
+.homepage-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background: #fff;
+    margin-bottom: 200px;
+}
+
+.homepage-title {
+    font-size: 10vw;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: #111;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 100px auto 32px auto;
+    line-height: 1.05;
+}
+
+.homepage-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    flex: 1 0 auto;
+    justify-content: flex-start;
+}
+
+.homepage-link-btn {
+    display: block;
+    width: 260px;
+    padding: 20px 0;
+    background: #111;
+    color: #fff;
+    border: none;
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+    cursor: pointer;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.homepage-link-btn:hover {
+    background: #1db954;
+    color: #fff;
+}
+
+/* Footer styles */
+.footer-nav {
+    width: 100vw;
+    max-width: 100vw;
+    margin: 0;
+    padding: 0;
+    border-top: 2px dotted #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    position: static;
+    height: 64px;
+    box-sizing: border-box;
+    gap: 0;
+}
+
+.footer-nav-link {
+    color: #111;
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: 500;
+    padding: 12px 24px;
+    transition: background 0.2s, color 0.2s;
+    flex: 1 1 0;
+    text-align: center;
+    min-width: 0;
+}
+
+.footer-nav-link:hover {
+    background: #1db954;
+    color: #fff;
+}
+
+.footer-mailing-list-container {
+    width: 100vw;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+    color: #fff;
+    margin: 0;
+    padding: 48px 0 32px 0;
+}
+
+.footer-mailing-list-container h2 {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+    text-align: center;
+    letter-spacing: 0.04em;
+}
+
+.footer-mailing-list-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    max-width: 340px;
+}
+
+.footer-mailing-list-container input[type="email"] {
+    width: 260px;
+    padding: 14px;
+    border: none;
+    border-bottom: 2px dotted #bbb;
+    border-radius: 0;
+    font-size: 1.1rem;
+    background: #111;
+    color: #fff;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+}
+
+.footer-mailing-list-container input[type="email"]::placeholder {
+    color: #bbb;
+    text-align: center;
+}
+
+.footer-mailing-list-container button {
+    width: 260px;
+    padding: 16px 0;
+    background: #fff;
+    color: #111;
+    border: none;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    margin: 0 auto;
+    display: block;
+}
+
+.footer-mailing-list-container button:hover {
+    background: #1db954;
+    color: #fff;
+}
+
+/* QR Code Page Form Styles */
+
+.qrpage-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 100px;
+    background: #fff;
+}
+
+.qrpage-title {
+    font-size: 6vw;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    color: #111;
+    text-transform: uppercase;
+    text-align: center;
+    margin: 100px auto 40px auto;
+    line-height: 1.05;
+}
+
+.qrpage-image {
+    display: block;
+    margin: 32px auto 24px auto;
+    max-width: 160px;
+    height: auto;
+    text-align: center;
+}
+
+.qrpage-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 46px;
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    border: 2px solid #111;
+    box-shadow: none;
+    padding: 32px 0px 0px;
+}
+
+.qrpage-label {
+    font-size: 1.1rem;
+    color: #111;
+    font-weight: 600;
+    align-self: center;
+    text-align: center;
+}
+
+.qrpage-input {
+    width: 100%;
+    padding: 10px 0px;
+    border: none;
+    border-bottom: 2px dotted #bbb;
+    border-radius: 0;
+    font-size: 1.1rem;
+    background: #fff;
+    color: #111;
+    transition: border 0.2s;
+    text-align: center;
+}
+
+.qrpage-input:focus {
+    border-bottom: 2px dotted #1db954;
+    outline: none;
+}
+
+.qrpage-input::placeholder {
+    text-align: center;
+}
+
+.qrpage-btn {
+    width: 100%;
+    padding: 24px;
+    background: #111;
+    color: #fff;
+    border: none;
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.qrpage-btn:hover {
+    background: #1db954;
+    color: #fff;
+}
+
+.qrpage-error {
+    color: #d32f2f;
+    font-size: 1rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.qrpage-status {
+    color: #555;
+    font-size: 0.98rem;
+    text-align: center;
+}

@@ -1,0 +1,64 @@
+openapi: 3.0.3
+info:
+  title: Home Energy Usage Uploader API
+  version: 1.0.0
+  description: |
+    Accepts a tic-tac-toe game board and decides the ai's next move or if there's a winner.
+servers:
+  - url: "https://${ApiGateway}.execute-api.${AWS::Region}.amazonaws.com/Test/"
+    description: API Gateway HTTP API stage
+paths:
+  /qrcode:
+    post:
+      x-amazon-apigateway-integration:
+        uri:
+          Fn::Sub: arn:aws:apigateway:${AWS::Region}:lambda:path/2015-03-31/functions/${getQrCodeFunction.Arn}/invocations
+        httpMethod: POST
+        type: aws_proxy
+      summary: Generate QR Code
+      operationId: generateQRCode
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/GenerateQRCodeRequest'
+      responses:
+        '200':
+          description: Successfully processed the QR code generation
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Response'
+        '400':
+          description: Invalid request 
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Response'
+        '500':
+          description: Unexpected internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Response'
+components:
+  schemas:
+    GenerateQRCodeRequest:
+      type: object
+      required: [link]
+      properties:
+        link:
+          type: string
+        chat:
+          type: boolean
+    Response:
+      type: object
+      required: [qrCodeS3Link, error]
+      properties:
+        qrCodeS3Link:
+          type: string
+          
+        error:
+          type: string
+security: []
